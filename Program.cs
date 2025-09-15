@@ -63,17 +63,16 @@ class Program {
                 }
             }
             
-            ///save file
-            string path = @"C:\SystemInfo\report.txt";
+            string path = @"C:\Users\DELL\Desktop\enotch\program\report\report.txt";
             Directory.CreateDirectory(Path.GetDirectoryName(path));
             File.AppendAllText(path, $"[{DateTime.Now}]\n{report}\n");
 
             Console.WriteLine("System info logged.");
 
-            // Wait 1 minute
             Thread.Sleep(60000);
         }
     }
 }
+
 
 
